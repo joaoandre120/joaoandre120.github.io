@@ -4,8 +4,7 @@
 layout: "home"
 
 title: "Clone Yūzōnō"
-description: "Extension repository for Mihon, Aniyomi and variants.
-It's a repository for learning proposes."
+description: "Extension repository for Mihon, Aniyomi and variants. It's a repository for learning proposes."
 
 hero:
   name: "Clone Yūzōnō"
