@@ -3,11 +3,12 @@
 # https://vitepress.dev/reference/default-theme-home-page
 layout: "home"
 
-title: "Yūzōnō"
-description: "Extension repository for Mihon, Aniyomi and variants."
+title: "Clone Yūzōnō"
+description: "Extension repository for Mihon, Aniyomi and variants.
+It's a repository for learning proposes."
 
 hero:
-  name: "Yūzōnō"
+  name: "Clone Yūzōnō"
   text: ""
   tagline: "Extension repository for Mihon, Aniyomi and variants"
   actions:
